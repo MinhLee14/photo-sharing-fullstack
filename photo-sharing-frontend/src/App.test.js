@@ -1,5 +1,17 @@
 import { render, screen } from "@testing-library/react";
 import App from "./App";
+import { getDefaultServerBaseUrl } from "./lib/fetchModelData";
+
+test("uses the StackBlitz backend preview URL in WebContainers", () => {
+  expect(
+    getDefaultServerBaseUrl(
+      "project-3000--session.local-credentialless.webcontainer.io",
+      "https:",
+    ),
+  ).toBe(
+    "https://project-8081--session.local-credentialless.webcontainer.io",
+  );
+});
 
 test("loads users from the API", async () => {
   global.fetch = jest.fn().mockResolvedValue({
