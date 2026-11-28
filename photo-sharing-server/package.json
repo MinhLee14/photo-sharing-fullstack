@@ -1,0 +1,22 @@
+{
+  "name": "photo-sharing-server",
+  "version": "1.0.0",
+  "description": "Express and MongoDB API for the photo-sharing app",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon index.js",
+    "db:load": "node ./db/dbLoad.js"
+  },
+  "keywords": ["photo-sharing", "express", "mongodb"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "dependencies": {
+    "cors": "2.8.5",
+    "dotenv": "16.4.5",
+    "express": "5.2.1",
+    "mongoose": "8.3.3"
+  }
+}

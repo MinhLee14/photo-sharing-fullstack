@@ -1,0 +1,19 @@
+.user-photos {
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.user-photo-image {
+  max-height: 560px;
+  object-fit: contain !important;
+  background-color: #f5f5f5;
+}
+
+.user-photo-missing {
+  padding: 16px;
+}
+
+.photo-comment {
+  overflow-wrap: anywhere;
+  padding: 8px 0;
+}

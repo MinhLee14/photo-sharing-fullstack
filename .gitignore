@@ -1,0 +1,21 @@
+# Dependencies and generated output
+**/node_modules/
+**/build/
+**/coverage/
+
+# Backend uses Yarn; do not track a duplicate npm lockfile
+photo-sharing-server/package-lock.json
+
+# Local environment variables and secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Editor and operating-system files
+**/.idea/
+.DS_Store
+
+# Package-manager logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

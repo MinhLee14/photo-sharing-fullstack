@@ -1,0 +1,18 @@
+{
+  "name": "photo-sharing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Photo-sharing application with React, Express, and MongoDB",
+  "scripts": {
+    "postinstall": "npm run install:all",
+    "install:frontend": "cd photo-sharing-frontend && npm install",
+    "install:server": "cd photo-sharing-server && corepack yarn@1.22.22 install --non-interactive",
+    "install:all": "npm run install:frontend && npm run install:server",
+    "start": "npm run start:frontend",
+    "start:frontend": "cd photo-sharing-frontend && npm start",
+    "start:server": "cd photo-sharing-server && corepack yarn@1.22.22 start",
+    "db:load": "cd photo-sharing-server && corepack yarn@1.22.22 db:load",
+    "test": "cd photo-sharing-frontend && npm test -- --watchAll=false",
+    "build": "cd photo-sharing-frontend && npm run build"
+  }
+}
