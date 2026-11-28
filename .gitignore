@@ -3,9 +3,6 @@
 **/build/
 **/coverage/
 
-# Backend uses Yarn; do not track a duplicate npm lockfile
-photo-sharing-server/package-lock.json
-
 # Local environment variables and secrets
 **/.env
 **/.env.*

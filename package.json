@@ -6,12 +6,12 @@
   "scripts": {
     "postinstall": "npm run install:all",
     "install:frontend": "cd photo-sharing-frontend && npm install",
-    "install:server": "cd photo-sharing-server && corepack yarn@1.22.22 install --non-interactive",
+    "install:server": "cd photo-sharing-server && npm install",
     "install:all": "npm run install:frontend && npm run install:server",
     "start": "npm run start:frontend",
     "start:frontend": "cd photo-sharing-frontend && npm start",
-    "start:server": "cd photo-sharing-server && corepack yarn@1.22.22 start",
-    "db:load": "cd photo-sharing-server && corepack yarn@1.22.22 db:load",
+    "start:server": "cd photo-sharing-server && npm start",
+    "db:load": "cd photo-sharing-server && npm run db:load",
     "test": "cd photo-sharing-frontend && npm test -- --watchAll=false",
     "build": "cd photo-sharing-frontend && npm run build"
   }

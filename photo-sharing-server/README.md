@@ -2,7 +2,7 @@
 
 1. Create a `.env` file in this directory and set `DB_URL` to the MongoDB
    connection string.
-2. Run `yarn install` once, then start the server with `yarn start`.
+2. Run `npm install` once, then start the server with `npm start`.
 3. If the database needs the sample records, run `node db/dbLoad.js`. This
    command replaces the existing users, photos, and schema metadata.
 4. Start the frontend separately. It calls `http://localhost:8081` by default;

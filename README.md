@@ -11,7 +11,6 @@
 ## Yêu cầu
 
 - Node.js và npm.
-- Corepack để chạy Yarn Classic 1.22.22 cho backend.
 - MongoDB Atlas database và connection string.
 
 ## Cài đặt
